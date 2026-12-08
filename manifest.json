@@ -1,0 +1,38 @@
+{
+  "slug": "shopee-br-net-margin-kit-inventory-sentinel",
+  "name": "Shopee BR Net Margin & Kit Inventory Sentinel",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Profitability & Inventory Sync",
+  "pitch_summary": "Automates real-time net margin auditing for Brazil orders by factoring the 20% combined commission and fixed per-item fees, while managing multi-SKU kit inventory deductions and ROAS breakeven alerts.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_br_net_margin",
+    "sync_kit_stock_deduction",
+    "audit_payout_reconciliation"
+  ],
+  "sample_payload": {
+    "order_sn": "231027ABC9876Z",
+    "is_free_shipping_program": true,
+    "fixed_fee_per_unit": 3.0,
+    "item_list": [
+      {
+        "sku_id": "KIT-POWER-01",
+        "components": [
+          "BAT-01",
+          "CHG-02"
+        ],
+        "unit_cost": 42.5,
+        "selling_price": 120.0
+      }
+    ],
+    "ads_spend_attributed": 15.4,
+    "standard_commission_rate": 0.14
+  },
+  "scopes": [
+    "order",
+    "product",
+    "inventory",
+    "payment"
+  ],
+  "payment_url": "https://buy.stripe.com/8x29AVeEx4pYc0sgUH9N51H"
+}
